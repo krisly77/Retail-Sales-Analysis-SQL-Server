@@ -211,28 +211,6 @@ Further analysis could explore:
 
 These additional analyses would provide a more comprehensive understanding of the factors influencing business performance.
 
-## Repository Structure
-
-```text
-Sales-Performance-SQL-Analysis/
-│
-├── SQL/
-│   ├── 01_Data_Exploration.sql
-│   ├── 02_Data_Quality_Analysis.sql
-│   ├── 03_Revenue_By_Product_Category.sql
-│   ├── 04_Top_Revenue_Generating_Products.sql
-│   ├── 05_Customer_Revenue_Contribution.sql
-│   ├── 06_Geographical_Sales_Distribution.sql
-│   └── 07_Monthly_Revenue_Trends.sql
-│
-├── Presentation/
-│   └── Sales_Performance_Business_Insights.pptx
-│
-├── Screenshots/
-│   └── Query_Results/
-│
-└── README.md
-```
 
 ## Conclusion
 
